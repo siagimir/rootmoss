@@ -8,6 +8,16 @@ Your copy never updates itself — to see whether an update is worth
 pulling, read the entries below, then follow `FIRST-TIME-HERE.md` §8.
 To be emailed per release: **Watch** the repo → *Custom* → *Releases*.
 
+## v0.1.12 — 2026-12-17
+
+- **New skill: `page-fetch`.** Some public pages reject the built-in
+  fetcher (403 / 429 / 503, retail sites and bot walls). The skill ships
+  a stdlib-only Python script that tries browser UA profiles in order
+  and checks the body for bot-wall stubs, with `--product` for
+  title / price / availability, `--json`, and `--html` / `--out` for raw
+  HTML. No credentials and no extra packages. Registered in
+  `AGENTS.md` core skills.
+
 ## v0.1.11 — 2026-10-28
 
 - **README leads with the category, not the architecture.** Added a

@@ -129,7 +129,7 @@ When a task matches a skill description: **read that `SKILL.md`
 fully**, follow its process exactly, do not invent a parallel workflow.
 
 Core skills: `start-topic`, `extract-memory`, `repo-audit`,
-`markdown-style`, `untrusted-research`.
+`markdown-style`, `untrusted-research`, `page-fetch`.
 
 ## Untrusted content (global)
 
