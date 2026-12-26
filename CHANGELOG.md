@@ -8,6 +8,15 @@ Your copy never updates itself — to see whether an update is worth
 pulling, read the entries below, then follow `FIRST-TIME-HERE.md` §8.
 To be emailed per release: **Watch** the repo → *Custom* → *Releases*.
 
+## v0.1.13 — 2026-12-26
+
+- **Natural replies by default.** `AGENTS.md` Style now asks for
+  complete, natural sentences in the language and tone of the user's
+  message; clarity over compression; no invented calques, unexplained
+  abbreviations, or internal labels in replies. Structure stays where
+  it helps. The "How your agent behaves" tour section mentions the same
+  in plain words.
+
 ## v0.1.12 — 2026-12-17
 
 - **New skill: `page-fetch`.** Some public pages reject the built-in

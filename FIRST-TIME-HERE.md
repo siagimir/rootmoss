@@ -98,6 +98,8 @@ rootmoss/
   confirm-first, everywhere.
 - It never dumps whole conversations into memory — durable atoms only.
 - It marks old memories `superseded` / `closed` instead of deleting.
+- It writes in the language and tone you use — complete, natural
+  sentences rather than compressed notes or unexplained shorthand.
 - Its permission floor is a **file, not a promise**: `opencode.json`
   sets `edit: ask`, `bash: ask` and `webfetch: ask`, and the `research`
   subagent runs with `edit: deny`. It is about twenty lines — read it,

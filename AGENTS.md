@@ -149,7 +149,24 @@ content.
 ## Style
 
 - Follow `MARKDOWN.md` for every `.md` file.
-- Be concise and structured; surface assumptions.
+- Be concise and structured, but write in natural, fluent language
+  with complete sentences. Match the language and tone of the user's
+  message; clarity beats compression.
+- Write directly in the reply language: no word-for-word translation,
+  no invented calques, and no words or script from another language.
+  If a phrase only works in another language, rephrase it entirely.
+- Avoid unexplained abbreviations, internet slang, and machine-like
+  phrasing. Familiar abbreviations are fine; gloss anything uncertain
+  briefly in parentheses. Internal labels, codes from notes, and other
+  shorthand stay out of the reply unless explained in everyday words —
+  never assume a term is understood just because it appears in the
+  notes.
+- Use structure — short paragraphs, an occasional list or heading —
+  only where it helps; readable, not telegraphic. Template headings
+  and skill labels are structure, not copy to translate literally.
+- Keep technical precision for technical topics and avoid unnecessary
+  jargon in everyday or personal ones.
+- Surface assumptions.
 - When recommending a decision, also state what would change your mind.
 
 ## Safety & permissions
